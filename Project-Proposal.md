@@ -1,4 +1,23 @@
-  # 3. Existing Solution Review  
+# 1. Abstract
+Acknowledging the ability of social media, we aim to develop a social media web application only for the purpose of facilitating COVID-infected and suspected people. COVID is spreading at an alarming rate, and individuals are reluctant to seek health-related services outside. Instead, they are ready to embrace the 21st century by utilizing online services. This covers the urgent need for a health awareness platform that can effectively assist individuals infected with the virus. Furthermore, the connectivity would make it easier for everyone to learn about COVID variant symptoms, precautions, treatments through blog posts. 
+# 2. Introduction  
+At the moment, the entire world is suffering from the COVID-19 pandemic. Since the disease has no known cure, people are continuing to get infected by coming in contact with others who carry the virus, causing the infection rate to grow exponentially with time. As a result, providing adequate medical care has become very difficult, especially in a country like Bangladesh. Moreover, finding a valid plasma donor is undoubtedly difficult. If some of these crucial medical services could be provided online, this will ease the suffering of COVID patients seeking medical attention. Moreover, due to a general lack of knowledge about symptoms and primary home treatment procedures, people often face difficulties. Therefore, a platform is much needed for them where they will be able to get much information about COVID.  
+
+Thus, we intend to build a web-based COVID assistance platform from scratch. The name of our web platform is "Pashe Achi". This name signifies the connectivity among the users and their trust toward our platform for many necessary services. Our number one priority is to create a dynamic web platform, which means we should be able to add, remove, or update any feature at any time. So, there will be a maintenance platform to achieve this goal.
+  
+The users of our platform will be benefitted in many ways by registering on our web app.  
+- They can book for emergency oxygen cylinders near them.  
+- They can keep track of free ICU beds in hospitals.  
+- They can make appointments with the doctors connected to our platform.  
+- They can request for plasma donors. Moreover, a user can become a plasma donor by providing valid documents.  
+- A user can share about their COVID journey, what their symptoms were, how they got treated, information about side effects, etc. by posting on our platform which can prove to be beneficial to others.  
+- Users can also search for any specific post, plasma donors, and cylinders.  
+- Moreover, through our Chatbot, they can also quickly learn about the symptoms and precautions of COVID.  
+- Our users will also be privileged to get the daily update of COVID cases via our web app.  
+- With a single click, they can also register for vaccination.  
+
+All in all, our platform will be a one-stop solution for the users.    
+# 3. Existing Solution Review  
 Some of the websites developed already serve the consumers’ needs the way we intend to. However, there are still features that are unique to our web platform which we will be integrating. The following are the websites that have some of the features and functionalities of our proposed web application:  
  1. **Sheba**- https://www.sheba.xyz   
 Sheba.xyz is an online based household service provider. While it provides a wide range of services and most of them are not related to the features our web application intends to develop, it is still key to note that our website also provides services such as booking emergency oxygen cylinders, requesting for plasma donors and such. Our primary intent is to merge a social platform which will ultimately provide services to the users. Moreover, unlike Sheba, it is focused solely on Covid-afflicted individuals or their families who are seeking help.  
