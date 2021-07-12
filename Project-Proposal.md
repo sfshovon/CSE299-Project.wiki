@@ -42,13 +42,13 @@ Corona Info is a website developed by the government of Bangladesh to also help 
 * Request for plasma donors  
 ## 4.2 Technical Details  
 We will be maintaining Slack to communicate with other members of the team. We will further use Trello to keep track of our group's activities, with cards indicating our work status. Furthermore, GitHub will be utilized to collaborate on the project and Sphinx will be used for the overall documentation. This will help us visualize the progressive development of the source code which will allow us to provide future version updates for our project. We will share our every detail with our Honorable faculty Rifat Ahmed Hassan Sir.
-* Operating System: Windows
-* Platform: Web
-* Framework: Django
-* Database: Firebase Realtime Database
-* Front-End: HTML, CSS, Bootstrap and JavaScript
-* Back-End: Python
-* System: Server System  
+* **Operating System**: Windows
+* **Platform**: Web
+* **Framework**: Django
+* **Database**: Firebase Realtime Database
+* **Front-End**: HTML, CSS, Bootstrap and JavaScript
+* **Back-End**: Python
+* **System**: Server System  
 ## 4.3 Roles & Responsibilities  
 Each member of our team of three has decided to divide the work of the features equally. Each member will develop the front-end and backend of the features included in their parts. Along with this, each member will have the responsibility to update their own work in GitHub, create cards in Trello and keep adequate communication via Slack. The distribution of the features among the team members is as follows:  
 | Shahriar Ferdous Shovon | Kanij Tamema Jahan Tama | Afsana Binte Rakib |
