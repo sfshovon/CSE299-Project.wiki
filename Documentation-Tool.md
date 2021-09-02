@@ -19,7 +19,7 @@ Sphinx is a tool that makes it easy for generating professional documentation fo
 
 For our documentation, we will follow the attached video for installing and using Sphinx to document python scripts on Windows 10.
 
-**Python Documentation using Sphinx tutorial** : [Link](https://www.youtube.com/watch?v=niHXysWpkIQ&t=428s)  
+**Python Documentation using Sphinx tutorial** : [Link](https://www.youtube.com/watch?v=MeaDUypDAoI&t=6s)  
 # Source Code Documentation Example  
 **Source Code:**
 
